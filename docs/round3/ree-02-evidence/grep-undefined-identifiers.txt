@@ -1,0 +1,18 @@
+# grep: checkTokenOr2022Prog across whole repo tree @ 161ed3c
+../percolator-lean/Percolator/RewardModule.lean:470:    checkTokenOr2022Prog effTargetTokProg
+(only the call site at RewardModule.lean:470; NO definition anywhere)
+
+# grep: def checkTokenProg
+../percolator-lean/Percolator/Program.lean:46:def checkTokenProg (tokProg : AccountView) : SolanaM Unit := do
+
+# RewardModule.lean imports @161ed3c
+import LeanSVM
+import Percolator.Layout
+
+namespace Percolator.RewardModule
+
+open LeanSVM
+open LeanSVM.Input
+open LeanSVM.Math
+open LeanSVM.CPI
+open Percolator
